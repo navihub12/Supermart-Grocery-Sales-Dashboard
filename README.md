@@ -6,6 +6,10 @@ This project focuses on analysing grocery retail sales data to understand sales 
 
 An interactive dashboard was developed using Microsoft Excel to transform raw sales data into meaningful visual insights that can support better business decisions.
 
+## 📸 Dashboard Preview
+
+![Supermart Grocery Sales Dashboard](Dashboard%20SGS%20VN.png)
+
 ## 🎯 Project Objectives
 
 - Analyse overall sales and profit performance.
@@ -78,19 +82,17 @@ Users can filter the dashboard using:
 - Kanyakumari records the highest city-level sales.
 - Trichy records the lowest city-level profit.
 
-## 📁 Project Files
+### 📁 Project Files
 
-The repository will contain:
-
-- Excel dashboard workbook
-- Original dataset
-- Dashboard screenshots
-- Project documentation
+- `Supermart Grocery Sales - Retail Analytics Dataset.csv` – Original dataset
+- `Supermart_Grocery_Sales_vn_Working.xlsx` – Completed Excel working file
+- `Dashboard SGS VN.png` – Final dashboard screenshot
+- `README.md` – Project documentation
 
 ## 👩‍💻 Project Status
 
-Dashboard development completed; final review and documentation in progress.
+**Completed** – Interactive Supermart Grocery Sales Dashboard developed using Microsoft Excel as part of a hands-on Data Science Internship.
 
 ---
 
-**This project was completed as part of a hands-on Data Analytics Internship.**
+**This project was completed as part of a hands-on Data Science Internship.**
